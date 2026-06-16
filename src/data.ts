@@ -2,6 +2,47 @@ import { Project, CaptionStyle } from './types';
 
 export const DEFAULT_PROJECTS: Project[] = [
   {
+    id: 'proj-3',
+    title: '423 Years of American History in 13 Minutes (Fun History)',
+    originalDuration: 764, // 12 mins 44 secs
+    sourceUrl: 'https://www.youtube.com/watch?v=3D5Pm_s2wxo',
+    videoUrl: 'https://www.youtube.com/watch?v=3D5Pm_s2wxo',
+    status: 'completed',
+    createdAt: '2026-06-16T12:00:00Z',
+    timestamps: [
+      {
+        id: 'ts-h1',
+        startTime: 605, // 10:05
+        endTime: 694,  // 11:34
+        label: '#1 The Day Spain\'s Empire Fell in Cuba',
+        viralityScore: 95,
+        reason: 'Action-focused transition explaining major geopolitical power balance shift, extremely engaging for history fans.',
+        speaker: 'Fun History narrator',
+        phrase: 'American businessmen took control of the Hawaiian Islands, leading to intense debates over imperialism, while local populations organized non-violent protests against expansion.'
+      },
+      {
+        id: 'ts-h2',
+        startTime: 289, // 04:49
+        endTime: 355,  // 05:55
+        label: '#2 From France to America: The Louisiana Purchase',
+        viralityScore: 91,
+        reason: 'Detailed and fast-paced description of the Napoleon transaction with high emotional hook value.',
+        speaker: 'Fun History narrator',
+        phrase: 'Napoleon decides to sell the entire Louisiana Territory to America to fund his upcoming wars in Europe and secure rapid funds, instantly doubling the size of the young republic.'
+      },
+      {
+        id: 'ts-h3',
+        startTime: 694, // 11:34
+        endTime: 751,  // 12:31
+        label: '#3 1914: The Year America Changed Forever',
+        viralityScore: 87,
+        reason: 'Highly dramatic sequence focusing on early global industrialization milestones.',
+        speaker: 'Fun History narrator',
+        phrase: 'Theodore Roosevelt rises to power and orchestrates the construction of the Panama Canal, establishing a critical trade route connecting the Atlantic and Pacific oceans.'
+      }
+    ]
+  },
+  {
     id: 'proj-1',
     title: 'Habits That Change Your Focus (Andrew Huberman Style)',
     originalDuration: 180, // 3 mins Focus podcast
@@ -82,7 +123,7 @@ export const CAPTION_PRESETS: { name: string; style: CaptionStyle }[] = [
       size: 'xl',
       effect: 'glow',
       position: 'center',
-      textColor: '#FACC15', // Yellow yellow accent
+      textColor: '#00c853', // Match neon green accent style
       backgroundColor: 'rgba(0,0,0,0.85)'
     }
   },

@@ -1,0 +1,28 @@
+# -------------------------------------------------------------
+# wrangler.toml - Cloudflare Configuration File
+# -------------------------------------------------------------
+
+name = "ai-video-caption-studio"
+compatibility_date = "2026-06-15"
+
+# If deploying as a Cloudflare Pages Project:
+# Pages projects will automatically pick up bindings defined here.
+[pages_build_config]
+build_command = "npm run build"
+destination_dir = "dist"
+
+# D1 Database Bindings
+[[d1_databases]]
+binding = "DB"
+database_name = "caption-studio-prod-d1"
+database_id = "YOUR_D1_DATABASE_ID_HERE"
+
+# R2 Buckets Bindings
+[[r2_buckets]]
+binding = "VIDEO_BUCKET"
+bucket_name = "caption-studio-media-bucket"
+
+# Cloudflare Queues Bindings
+[[queues.producers]]
+binding = "JOBS_QUEUE"
+queue = "compression-transcription-queue"
